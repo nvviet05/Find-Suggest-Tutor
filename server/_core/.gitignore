@@ -1,0 +1,9 @@
+node_modules
+dist
+build
+.env
+.env.*
+pnpm-lock.yaml
+package-lock.json
+.DS_Store
+.vscode
